@@ -1,0 +1,259 @@
+# 🎓 Atividade 01 - React JS
+
+**Curso:** Técnico em Desenvolvimento de Sistemas  
+**Disciplina:** Frontend - React JS  
+**Conteúdo abordado:** Variáveis, Componentes, JSX, Props, Renderização de Listas
+
+---
+
+## 📋 Descrição da Atividade
+
+Esta atividade consiste no desenvolvimento de **4 projetos independentes** em React JS utilizando Vite, cada um explorando um conceito fundamental da biblioteca React.
+
+Os projetos foram criados separadamente para facilitar o entendimento de cada conceito de forma isolada e didática.
+
+---
+
+## 🗂️ Estrutura Geral
+
+```
+atividade-01-react/
+├── projeto-01/          ← Variáveis
+├── projeto-02/          ← Componentes
+├── projeto-03/          ← Props
+└── projeto-04/          ← JSX + Renderização de Listas
+```
+
+> Cada pasta é um projeto React independente criado com Vite.
+
+---
+
+## 🚀 Tecnologias Utilizadas
+
+| Tecnologia | Versão | Descrição |
+|------------|--------|-----------|
+| React | ^18.2.0 | Biblioteca JavaScript para construção de interfaces |
+| Vite | ^5.0.8 | Build tool e servidor de desenvolvimento |
+| JSX | - | Sintaxe que permite escrever HTML dentro do JavaScript |
+| JavaScript | ES6+ | Linguagem de programação |
+
+> **Nota:** Não foram utilizadas bibliotecas externas como React Router, Tailwind, Bootstrap, TypeScript, APIs ou banco de dados, conforme solicitado.
+
+---
+
+## 📁 Projeto 01 — Variáveis
+
+### 🎯 Objetivo
+Trabalhar com **variáveis** em React, exibindo os dados de um produto na tela.
+
+### 📋 O que foi feito
+- Declaradas variáveis com `const` para armazenar os dados do produto
+- Exibidos os valores das variáveis no JSX usando interpolação `{ }`
+
+### 📂 Arquivos principais
+```
+projeto-01/
+├── src/
+│   ├── App.jsx        ← Variáveis do produto
+│   └── main.jsx       ← Ponto de entrada
+├── index.html
+├── package.json
+├── vite.config.js
+└── README.md
+```
+
+### 🖥️ Resultado
+Página exibindo:
+- 📱 Nome: Smartphone Galaxy S24
+- 📝 Descrição: Celular com tela AMOLED de 6.2 polegadas...
+- 🏷️ Marca: Samsung
+- 💰 Preço: R$ 3.999,99
+
+### 🔑 Conceito aprendido
+**Variáveis em JSX:** Em React, declaramos variáveis dentro do componente e exibimos seus valores no JSX usando chaves `{ }`.
+
+---
+
+## 📁 Projeto 02 — Componente (DadosUsuario)
+
+### 🎯 Objetivo
+Criar um **componente** React separado chamado `DadosUsuario.jsx`.
+
+### 📋 O que foi feito
+- Criado o componente `DadosUsuario.jsx` dentro da pasta `src/components/`
+- Importado e utilizado o componente no `App.jsx`
+
+### 📂 Arquivos principais
+```
+projeto-02/
+├── src/
+│   ├── components/
+│   │   └── DadosUsuario.jsx   ← Componente com dados do usuário
+│   ├── App.jsx                ← Importa e usa DadosUsuario
+│   └── main.jsx
+├── index.html
+├── package.json
+├── vite.config.js
+└── README.md
+```
+
+### 🖥️ Resultado
+Página exibindo:
+- 📝 Nome: Maria
+- 📝 Sobrenome: Silva
+- 📧 E-mail: maria.silva@email.com
+- ⚧ Sexo: Feminino
+- 🎂 Idade: 25 anos
+
+### 🔑 Conceito aprendido
+**Componentes:** Funções JavaScript que retornam JSX. Permitem dividir a interface em partes menores, organizadas e reutilizáveis.
+
+---
+
+## 📁 Projeto 03 — Props (Pessoa)
+
+### 🎯 Objetivo
+Criar um componente `Pessoa.jsx` que receba dados via **Props**.
+
+### 📋 O que foi feito
+- Criado o componente `Pessoa.jsx` que recebe `nome`, `idade`, `cidade` e `endereco` via props
+- No `App.jsx`, o componente é chamado passando valores diferentes via atributos
+
+### 📂 Arquivos principais
+```
+projeto-03/
+├── src/
+│   ├── components/
+│   │   └── Pessoa.jsx         ← Recebe props
+│   ├── App.jsx                ← Passa props para Pessoa
+│   └── main.jsx
+├── index.html
+├── package.json
+├── vite.config.js
+└── README.md
+```
+
+### 🖥️ Resultado
+Dois cards exibindo:
+
+**Card 1 — João Pedro**
+- 🎂 Idade: 28 anos
+- 🏙️ Cidade: São Paulo
+- 📍 Endereço: Rua das Flores, 123 - Centro
+
+**Card 2 — Ana Carolina**
+- 🎂 Idade: 32 anos
+- 🏙️ Cidade: Rio de Janeiro
+- 📍 Endereço: Av. Atlântica, 456 - Copacabana
+
+### 🔑 Conceito aprendido
+**Props (Propriedades):** Forma de passar dados de um componente pai para um componente filho. O pai envia os dados como atributos da tag, e o filho recebe através do parâmetro `props`.
+
+---
+
+## 📁 Projeto 04 — JSX + Renderização de Listas (Carro)
+
+### 🎯 Objetivo
+Criar um componente `Carro.jsx` que retorne uma **lista de 5 itens** usando renderização de listas.
+
+### 📋 O que foi feito
+- Criado um array com 5 objetos (celulares iPhone)
+- Utilizado o método `.map()` para renderizar cada item como JSX
+- Cada item possui uma `key` única para identificação do React
+
+### 📂 Arquivos principais
+```
+projeto-04/
+├── src/
+│   ├── components/
+│   │   └── Carro.jsx          ← Lista com .map()
+│   ├── App.jsx                ← Importa Carro
+│   └── main.jsx
+├── index.html
+├── package.json
+├── vite.config.js
+└── README.md
+```
+
+### 🖥️ Resultado
+Lista de 5 iPhones:
+
+| # | Nome | Modelo | Marca | Preço |
+|---|------|--------|-------|-------|
+| 1 | iPhone 15 Pro Max | 2024 | Apple | R$ 8.999,00 |
+| 2 | iPhone 15 Pro | 2024 | Apple | R$ 7.999,00 |
+| 3 | iPhone 15 | 2024 | Apple | R$ 5.999,00 |
+| 4 | iPhone 14 Pro | 2023 | Apple | R$ 6.999,00 |
+| 5 | iPhone 14 | 2023 | Apple | R$ 4.999,00 |
+
+### 🔑 Conceitos aprendidos
+- **Renderização de Listas:** Uso do `.map()` para transformar um array de dados em elementos JSX
+- **Key:** Atributo obrigatório que ajuda o React a identificar cada item da lista de forma única, melhorando performance e evitando bugs
+
+---
+
+## ⚙️ Como Executar os Projetos
+
+### Pré-requisitos
+- [Node.js](https://nodejs.org/) instalado (versão 18 ou superior)
+- NPM (vem junto com o Node.js)
+
+### Passo a passo (para cada projeto)
+
+```bash
+# 1. Acesse a pasta do projeto
+cd projeto-0X
+
+# 2. Instale as dependências
+npm install
+
+# 3. Execute o projeto
+npm run dev
+```
+
+O terminal mostrará um link como `http://localhost:5173/`. Abra no navegador para visualizar.
+
+> **Nota:** Se for a primeira vez criando o projeto, use `npm create vite@latest .` e escolha **React → JavaScript** antes do `npm install`.
+
+---
+
+## ✅ Checklist de Requisitos
+
+- [x] **Variáveis** — Projeto 01
+- [x] **Componentes** — Projeto 02 (`DadosUsuario.jsx`)
+- [x] **JSX** — Todos os projetos
+- [x] **Props** — Projeto 03 (`Pessoa.jsx`)
+- [x] **Renderização de listas** — Projeto 04 (`Carro.jsx`)
+- [x] Lista com **5 itens** — Projeto 04
+- [x] Cada item mostra: **Nome, Modelo, Marca, Preço** — Projeto 04
+- [x] Uso de `.map()` para renderização — Projeto 04
+- [x] Uso correto de `key` — Projeto 04
+- [x] `README.md` em cada projeto
+- [x] Projetos criados com Vite
+- [x] Execução via `npm run dev`
+- [x] Sem tecnologias externas desnecessárias
+
+---
+
+## 🧠 Conceitos React Aplicados
+
+| Conceito | Projeto | Descrição |
+|----------|---------|-----------|
+| Variáveis | 01 | Declaração de dados com `const` e exibição no JSX |
+| Componentes | 02 | Separação da interface em arquivos reutilizáveis |
+| JSX | Todos | Sintaxe que mistura HTML com JavaScript |
+| Props | 03 | Passagem de dados de pai para filho |
+| Renderização de Listas | 04 | Uso de `.map()` e `key` para exibir arrays |
+
+---
+
+## 👨‍🏫 Informações do Aluno
+
+- **aluna:** Ana Paula Lima Ferreira
+- **Curso:** Técnico em Desenvolvimento de Sistemas
+- **Disciplina:** Frontend - React JS
+
+
+---
+
+> _"Esta atividade foi desenvolvida com o objetivo de praticar os conceitos fundamentais do React JS de forma simples e didática, utilizando apenas React, JSX e JavaScript puro."_
